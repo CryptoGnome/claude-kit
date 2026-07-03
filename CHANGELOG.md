@@ -2,6 +2,16 @@
 
 All notable changes to claude-kit. Versions track `plugin.json`; `/plugin update` keys on them.
 
+## [1.3.0] — 2026-07-01
+
+### Changed
+- **`seo-geo-aeo` deepened → `v1.2.0`** with hard-won practitioner lessons (folded from a founder's "35k organic clicks/month" write-up the user shared):
+  - **Site architecture & internal linking** — group pages under a parent hub, lean nav, breadcrumbs, don't over-link.
+  - Sharper **slugs** (3–4 lowercase hyphenated keyword words, never integer/ID slugs) + **iterate meta on CTR in Search Console**.
+  - **Don't over-optimize** guardrail — no keyword-stuffing / thin pSEO / padding — with the authority-exception note.
+  - **Off-page & authority** — honest that backlinks are the #1 lever the audit *can't* measure, plus the ethical bootstrapper link-earning playbook.
+  New capability in an existing skill = **minor** (`1.2.0 → 1.3.0`).
+
 ## [1.2.0] — 2026-07-01
 
 ### Added — four engineering skills (from mattpocock/skills, distilled our way)
