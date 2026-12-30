@@ -2,6 +2,11 @@
 
 All notable changes to claude-kit. Versions track `plugin.json`; `/plugin update` keys on them.
 
+## [1.4.0] — 2026-12-29
+
+### Added
+- **Design references** for `anti-slop-frontend` → `v1.1.0` and `redesign-existing-projects` → `v1.1.0`: a shared `references/inspiration.md` that says which site answers which question (Mobbin, Inspora, UI SDK, Kite), what works without an account, and what may be reused. New capability in existing skills = **minor** (`1.3.0 → 1.4.0`).
+
 ## [1.3.0] — 2026-07-01
 
 ### Changed

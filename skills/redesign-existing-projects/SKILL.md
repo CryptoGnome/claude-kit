@@ -1,7 +1,7 @@
 ---
 name: redesign-existing-projects
 description: Upgrade an EXISTING website or app to premium quality without breaking it. Audits the current design, finds generic/AI patterns, and applies high-end fixes that work with the existing stack (any CSS framework or vanilla CSS). Use when the user wants to redesign, polish, upgrade, modernize, or "make an existing site look less generic / more premium". Do NOT use for building a brand-new site from scratch — use anti-slop-frontend for that.
-version: 1.0.0
+version: 1.1.0
 license: MIT
 ---
 
@@ -11,7 +11,7 @@ Upgrade what's already there. Work with the existing stack — do not migrate fr
 
 ## Workflow
 1. **Scan** — read the codebase. Identify the framework, styling method (Tailwind v3/v4, vanilla CSS, styled-components, …), and current design patterns.
-2. **Diagnose** — first apply the shared aesthetic rules from the [`anti-slop-frontend`](../anti-slop-frontend/SKILL.md) skill (fonts, color, layout clichés, interactive states, copy tells — the one source of truth), then run the existing-code audit in [`references/audit-checklist.md`](references/audit-checklist.md). List every generic pattern, weak point, and missing state you find.
+2. **Diagnose** — first apply the shared aesthetic rules from the [`anti-slop-frontend`](../anti-slop-frontend/SKILL.md) skill (fonts, color, layout clichés, interactive states, copy tells — the one source of truth), then run the existing-code audit in [`references/audit-checklist.md`](references/audit-checklist.md). List every generic pattern, weak point, and missing state you find. For each screen you plan to change, compare it with real work: [`inspiration.md`](../anti-slop-frontend/references/inspiration.md) lists the sites and what may be reused.
 3. **Fix** — apply targeted upgrades within the existing stack. Improve what's there; keep changes small and reviewable.
 
 ## Fix priority (max impact, min risk)

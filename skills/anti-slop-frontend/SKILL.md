@@ -1,7 +1,7 @@
 ---
 name: anti-slop-frontend
 description: Anti-slop guardrails for building NEW frontend UI (landing pages, portfolios, marketing sites) that doesn't look AI-templated. Infers the right direction from the brief, sets variance/motion/density dials, and enforces countable anti-slop rules. Use when building or designing a new landing page, hero, portfolio, or marketing site, or when the user wants UI that "looks less generic / less AI / more designed". Do NOT use for dashboards or data-dense product UI; to upgrade an EXISTING site use redesign-existing-projects instead.
-version: 1.0.0
+version: 1.1.0
 license: MIT
 ---
 
@@ -12,6 +12,8 @@ For **new** landing pages, portfolios, and marketing sites. Every rule here is c
 ## 0. Read the brief before touching code
 Infer: **page kind** (SaaS / consumer / agency / portfolio / editorial), **vibe words** the user used, **references** they named, **audience** (the audience picks the aesthetic, not your taste), and any **existing brand assets**. Then state a one-line **Design Read** before generating:
 > "Reading this as: \<page kind> for \<audience>, \<vibe> language, leaning \<design system / aesthetic>."
+
+If the user named no references, collect 3 to 5 first: [`references/inspiration.md`](references/inspiration.md) says which site answers which question and what may be reused.
 
 If the read genuinely forks, ask **one** question. If you can infer it, don't ask — declare and proceed.
 
